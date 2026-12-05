@@ -1,117 +1,101 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# محمود | Mahmoud
+# MAHMOUD
+### Computer Science Student | Aspiring Machine Learning Engineer
 
-### Computer Science Student · Aspiring ML Engineer
+**DATA SCIENCE · MACHINE LEARNING · APPLIED AI**
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Data-Driven+Solutions;Exploring+Machine+Learning;Learning+AI+Engineering;Turning+Ideas+Into+Real+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=19\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Building+Data-Driven+Solutions;Exploring+Machine+Learning;Learning+AI+Engineering;Turning+Ideas+Into+Real+Projects)" />
+[![GitHub](https://img.shields.io/badge/GitHub-mhmud010-181717?style=for-the-badge&logo=github)](https://github.com/mhmud010)
+[![Profile](https://img.shields.io/badge/Focus-ML%20Engineering-00B4D8?style=for-the-badge)](https://github.com/mhmud010?tab=repositories)
 
-\<br/>
-
-
-
-\</div>
+</div>
 
 ---
 
-## `01 / ABOUT ME`
+## `01` — ABOUT
 
-```python
-class Mahmoud:
-    def __init__(self):
-        self.role = "Computer Science Student"
-        self.interests = [
-            "Data Science",
-            "Machine Learning",
-            "ML Engineering",
-            "Applied AI"
-        ]
-        self.currently_learning = [
-            "Transformers",
-            "FastAPI",
-            "Linux"
-        ]
-        self.goal = "Build real-world intelligent solutions"
+I'm a Computer Science student interested in using data and machine learning to solve practical problems.
 
-    def say_hi(self):
-        return "Always learning. Always building."
-```
+I'm building my foundations in **Data Science** and **Machine Learning**, while exploring the engineering skills needed to turn models into useful applications.
 
-I'm a Computer Science student interested in building intelligent, data-driven applications and solving real-world problems through technology.
-
-I enjoy exploring datasets, developing machine learning models, and turning technical knowledge into practical projects.
-
-My focus is on developing strong foundations in Data Science and gradually moving toward Machine Learning Engineering and Applied AI.
+- Exploring datasets and extracting meaningful insights.
+- Building and evaluating machine learning models.
+- Learning Transformer architectures and modern AI.
+- Developing software and deployment skills.
 
 ---
 
-## `02 / TECH STACK`
+## `02` — TECH STACK
 
-### Programming & Data
+**Programming & Development**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,sql,git,github,linux,vscode](https://skillicons.dev/icons?i=python,sql,git,github,linux,vscode)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-### Data Science & Machine Learning
+**Data Science & Machine Learning**
 
-\<p> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/> \</p>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-### Currently Exploring
+**Currently Learning**
 
-\<p> \<img src="[https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/> \</p>
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 ---
 
-## `03 / FEATURED PROJECTS`
+## `03` — FEATURED PROJECT
 
 ### Insurance Cost Prediction
 
-**Machine Learning · Regression · Data Science**
+A regression project that predicts medical insurance charges from demographic and lifestyle features.
 
-A machine learning project focused on predicting individual medical insurance costs using demographic and lifestyle features.
+**Project workflow**
+- Data cleaning and preprocessing
+- Exploratory Data Analysis
+- Feature engineering
+- Regression model training
+- Model evaluation and comparison
 
-- Data Cleaning & Exploratory Data Analysis
-- Feature Engineering
-- Model Training & Evaluation
-- Regression Model Comparison
-
-🔗 [View Project](https://github.com/mhmud010/insurance-cost-prediction)
-
----
-
-## `04 / GITHUB ANALYTICS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mhmud010&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=mhmud010\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mhmud010&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mhmud010\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=mhmud010&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mhmud010\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+[**View repository →**](https://github.com/mhmud010/insurance-cost-prediction)
 
 ---
 
-## `05 / CURRENT MISSION`
+## `04` — CURRENT FOCUS
 
 ```text
-[01] Strengthening Data Science foundations
-[02] Understanding Transformers & Modern AI
-[03] Learning to deploy ML models using FastAPI
-[04] Building practical engineering projects
-[05] Developing production-oriented problem-solving skills
+01  /  Strengthening Data Science foundations
+02  /  Understanding Transformer architectures
+03  /  Learning FastAPI and model deployment
+04  /  Building practical Machine Learning projects
+05  /  Developing engineering and problem-solving skills
 ```
 
 ---
 
-\<div align="center">
+## `05` — GITHUB
 
-### `BUILD. LEARN. IMPROVE. REPEAT.`
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)"/>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mhmud010&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/mhmud010)
 
-**Thanks for visiting my profile!**
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mhmud010&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/mhmud010?tab=repositories)
 
-\</div>
+</div>
+
+---
+
+<div align="center">
+
+**THINK · BUILD · EXPERIMENT · IMPROVE**
+
+*Always learning. Always building.*
+
+</div>
