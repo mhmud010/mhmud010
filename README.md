@@ -1,42 +1,40 @@
 <div align="center">
 
-# MAHMOUD
-### Computer Science Student | Aspiring Machine Learning Engineer
+# MAHMOUD WAEL
 
-**DATA SCIENCE · MACHINE LEARNING · APPLIED AI**
+### Data · Artificial Intelligence · Cloud Engineering
+
+**Computer Science Student | Building Data-Driven and Intelligent Systems**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mhmud010-181717?style=for-the-badge&logo=github)](https://github.com/mhmud010)
-[![Profile](https://img.shields.io/badge/Focus-ML%20Engineering-00B4D8?style=for-the-badge)](https://github.com/mhmud010?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahmoud%20Wael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-wael-5991a436b/)
 
 </div>
 
 ---
 
-## `01` — ABOUT
+## PROFILE
 
-I'm a Computer Science student interested in using data and machine learning to solve practical problems.
+I'm a Computer Science student focused on building practical skills across **Data, Artificial Intelligence, and Cloud Engineering**.
 
-I'm building my foundations in **Data Science** and **Machine Learning**, while exploring the engineering skills needed to turn models into useful applications.
+I work with data, develop machine learning solutions, explore modern AI architectures, and build the software foundations needed to deploy and operate intelligent applications.
 
-- Exploring datasets and extracting meaningful insights.
-- Building and evaluating machine learning models.
-- Learning Transformer architectures and modern AI.
-- Developing software and deployment skills.
+My approach is engineering-driven: understand the problem, work with the data, build a solution, evaluate its performance, and make it usable.
 
 ---
 
-## `02` — TECH STACK
+## TECHNICAL SKILLS
 
-**Programming & Development**
+### Programming & Development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**Data Science & Machine Learning**
+### Data & Machine Learning
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -44,43 +42,46 @@ I'm building my foundations in **Data Science** and **Machine Learning**, while 
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-**Currently Learning**
+### Artificial Intelligence
 
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102A43?style=flat-square)
+
+### Cloud & Systems
+
+![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-2563EB?style=flat-square&logo=icloud&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
-## `03` — FEATURED PROJECT
+## SELECTED PROJECT
 
 ### Insurance Cost Prediction
 
-A regression project that predicts medical insurance charges from demographic and lifestyle features.
+**Machine Learning · Regression · Python**
+
+A machine learning project that predicts medical insurance costs using demographic and lifestyle features.
 
 **Project workflow**
 - Data cleaning and preprocessing
-- Exploratory Data Analysis
+- Exploratory data analysis
 - Feature engineering
 - Regression model training
 - Model evaluation and comparison
 
-[**View repository →**](https://github.com/mhmud010/insurance-cost-prediction)
+[**Explore the project →**](https://github.com/mhmud010/insurance-cost-prediction)
 
 ---
 
-## `04` — CURRENT FOCUS
+## ENGINEERING INTERESTS
 
-```text
-01  /  Strengthening Data Science foundations
-02  /  Understanding Transformer architectures
-03  /  Learning FastAPI and model deployment
-04  /  Building practical Machine Learning projects
-05  /  Developing engineering and problem-solving skills
-```
+- **Data:** data analysis, preprocessing, feature engineering, and extracting useful insights.
+- **Artificial Intelligence:** machine learning, model development, and transformer-based architectures.
+- **Cloud Engineering:** understanding cloud infrastructure and the foundations for deploying and operating applications.
 
 ---
 
-## `05` — GITHUB
+## GITHUB
 
 <div align="center">
 
@@ -94,8 +95,8 @@ A regression project that predicts medical insurance charges from demographic an
 
 <div align="center">
 
-**THINK · BUILD · EXPERIMENT · IMPROVE**
+**BUILD · LEARN · ENGINEER**
 
-*Always learning. Always building.*
+[GitHub](https://github.com/mhmud010) · [LinkedIn](https://www.linkedin.com/in/mahmoud-wael-5991a436b/)
 
 </div>
