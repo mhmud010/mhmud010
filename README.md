@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=MAHMOUD%20WAEL&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=AI%20%2F%20ML&descSize=20&descAlignY=60" alt="Mahmoud Wael" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=160&section=header&text=MAHMOUD%20WAEL&fontColor=FFFFFF&fontSize=46&fontAlignY=50" alt="Mahmoud Wael" width="100%" />
 
-**Computer Science Student | Building Data-Driven and Intelligent Systems**
+**Computer Science Student | Turning Data into Production-Ready AI Systems**
 
 <a href="https://github.com/mhmud010"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
 &nbsp;&nbsp;
