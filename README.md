@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=MAHMOUD%20WAEL&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=Data%20%C2%B7%20Artificial%20Intelligence%20%C2%B7%20Cloud%20Engineering&descSize=16&descAlignY=60" alt="Mahmoud Wael" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=MAHMOUD%20WAEL&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=AI%20%2F%20ML&descSize=20&descAlignY=60" alt="Mahmoud Wael" width="100%" />
 
 **Computer Science Student | Building Data-Driven and Intelligent Systems**
 
