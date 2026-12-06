@@ -75,22 +75,19 @@ My approach is engineering-driven: **understand the problem, work with the data,
 
 ---
 
-## SELECTED PROJECT
+## ENGINEERING WORKFLOW
 
-### Insurance Cost Prediction
+How I take an idea from raw data to a working, deployable system.
 
-**Machine Learning · Regression · Python**
+| Stage | What I do | Tools |
+|:---|:---|:---|
+| **1. Data** | Collect, clean, explore, and engineer features | Python · Pandas · NumPy · SQL |
+| **2. Model** | Train and iterate on ML and deep learning models | Scikit-learn · PyTorch · Transformers |
+| **3. Evaluate** | Measure performance, compare approaches, find failure modes | Scikit-learn · Matplotlib · Seaborn |
+| **4. Serve** | Expose the model as a clean, documented API | FastAPI · Python |
+| **5. Deploy** | Containerize and run it in the cloud | Docker · AWS · Linux · Bash |
 
-A machine learning project that predicts medical insurance costs using demographic and lifestyle features.
-
-**Project workflow**
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Feature engineering
-- Regression model training
-- Model evaluation and comparison
-
-[**Explore the project →**](https://github.com/mhmud010/insurance-cost-prediction)
+Every project is version-controlled with **Git** and documented so it can be understood, reproduced, and extended.
 
 ---
 
