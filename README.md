@@ -4,8 +4,9 @@
 
 **Computer Science Student | Building Data-Driven and Intelligent Systems**
 
-[![GitHub](https://img.shields.io/badge/GitHub-mhmud010-181717?style=for-the-badge&logo=github)](https://github.com/mhmud010)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahmoud%20Wael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-wael-5991a436b/)
+<a href="https://github.com/mhmud010"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mahmoud-wael-5991a436b/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
 
 </div>
 
@@ -103,9 +104,12 @@ Every project is version-controlled with **Git** and documented so it can be und
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mhmud010&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/mhmud010)
+[![Followers](https://img.shields.io/github/followers/mhmud010?style=for-the-badge&logo=github&label=Followers&color=2563EB)](https://github.com/mhmud010?tab=followers)
+[![Repositories](https://img.shields.io/badge/Repositories-Browse-0F172A?style=for-the-badge&logo=github)](https://github.com/mhmud010?tab=repositories)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mhmud010&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/mhmud010?tab=repositories)
+<a href="https://github.com/mhmud010">
+  <img src="https://ghchart.rshah.org/2563EB/mhmud010" alt="GitHub contribution graph" width="90%" />
+</a>
 
 </div>
 
@@ -115,7 +119,9 @@ Every project is version-controlled with **Git** and documented so it can be und
 
 **BUILD · LEARN · ENGINEER**
 
-[GitHub](https://github.com/mhmud010) · [LinkedIn](https://www.linkedin.com/in/mahmoud-wael-5991a436b/)
+<a href="https://github.com/mhmud010"><img src="https://skillicons.dev/icons?i=github" width="36" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mahmoud-wael-5991a436b/"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="LinkedIn" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=90&section=footer" width="100%" alt="" />
 
